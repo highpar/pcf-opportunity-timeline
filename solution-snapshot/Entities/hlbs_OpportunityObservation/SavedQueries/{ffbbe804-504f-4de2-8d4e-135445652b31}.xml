@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{ffbbe804-504f-4de2-8d4e-135445652b31}</savedqueryid>
+    <layoutxml>
+      <grid name="hlbs_opportunityobservations" jump="hlbs_name" select="1" icon="1" preview="1">
+        <row name="hlbs_opportunityobservation" id="hlbs_opportunityobservationid">
+          <cell name="hlbs_name" width="300" />
+          <cell name="createdon" width="125" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>2</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="hlbs_opportunityobservation">
+          <attribute name="hlbs_opportunityobservationid" />
+          <attribute name="hlbs_name" />
+          <attribute name="createdon" />
+          <order attribute="hlbs_name" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Exibição Associada de Timeline de Eventos" languagecode="1046" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>
